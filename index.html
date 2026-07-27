@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CORTEXUS • Physiotherapy at Home • Lucknow</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CORTEXUS Physiotherapy at Home in Lucknow. Neuro Rehab, Stroke Recovery, Pain Management & Post-Surgery Rehab. Call/WhatsApp 9115092012.">
+
+<style>
+    :root {
+        --gold: #d4a63f;
+        --blue: #0a4b78;
+        --dark: #111;
+        --light: #f8f8f8;
+    }
+
+    body {
+        margin: 0;
+        font-family: 'Inter', Arial, sans-serif;
+        background: var(--light);
+        color: var(--dark);
+    }
+
+    .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 28px;
+        background: white;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        border-bottom: 1px solid #eee;
+    }
+
+    .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .nav img {
+        height: 55px;
+    }
+
+    .nav-title {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--blue);
+        line-height: 1.2;
+    }
+
+    .nav-sub {
+        font-size: 12px;
+        color: #777;
+    }
+
+    .nav a {
+        text-decoration: none;
+        color: var(--dark);
+        font-weight: 500;
+        margin-left: 20px;
+        font-size: 15px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+        text-align: center;
+        background: linear-gradient(to bottom, rgba(10,75,120,0.85), rgba(10,75,120,0.65)),
+                    url('https://picsum.photos/1200/800?blur=2') center/cover;
+        color: white;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+        font-weight: 700;
+        margin-bottom: 10px;
+        color: var(--gold);
+        text-transform: uppercase;
+    }
+
+    .hero p {
+        font-size: 18px;
+        max-width: 600px;
+        margin: auto;
+        opacity: 0.95;
+    }
+
+    .cta {
+        margin-top: 25px;
+        display: inline-block;
+        padding: 14px 28px;
+        background: var(--gold);
+        color: white;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    .section {
+        padding: 60px 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .section h2 {
+        font-size: 32px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 40px;
+        color: var(--blue);
+    }
+
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+    }
+
+    .card {
+        background: white;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        text-align: left;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: var(--gold);
+    }
+
+    .card p {
+        font-size: 15px;
+        opacity: 0.85;
+    }
+
+    .contact-box {
+        background: var(--blue);
+        color: white;
+        padding: 40px;
+        border-radius: 14px;
+        text-align: center;
+        margin-top: 40px;
+    }
+
+    .contact-box a {
+        color: var(--gold);
+        font-size: 28px;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    footer {
+        background: var(--blue);
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+        font-size: 14px;
+    }
+
+    form {
+        background: white;
+        padding: 30px;
+        border-radius: 14px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        max-width: 600px;
+        margin: auto;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: 600;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 12px;
+        margin-bottom: 18px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px;
+        background: var(--gold);
+        color: white;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+    @media (max-width: 600px) {
+        .hero h1 { font-size: 32px; }
+        .hero p { font-size: 16px; }
+        .cta { font-size: 16px; padding: 12px 22px; }
+        .section h2 { font-size: 26px; }
+        .nav a { font-size: 13px; margin-left: 10px; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="nav">
+    <div class="nav-left">
+        <img src="cortexus-logo.png" alt="CORTEXUS Logo">
+        <div>
+            <div class="nav-title">CORTEXUS</div>
+            <div class="nav-sub">Rehab • Recovery • Performance</div>
+        </div>
+    </div>
+    <div>
+        <a href="#services">Services</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">Contact</a>
+    </div>
+</div>
+
+<section class="hero">
+    <h1>Physiotherapy Services at Home</h1>
+    <p>Expert home‑based physiotherapy in Lucknow. Neuro Rehab, Stroke Recovery, Pain Management & Post‑Surgery Rehab.</p>
+    <a href="https://wa.me/9115092012?text=Hi%20CORTEXUS,%20I%20want%20to%20book%20a%20physiotherapy%20appointment." class="cta">
+        WhatsApp Now
+    </a>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Physiotherapy at Home</h3>
+            <p>Professional physiotherapy sessions at your home for comfort and convenience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Neuro Rehabilitation</h3>
+            <p>Specialized neuro rehab to improve mobility, balance and strength.</p>
+        </div>
+
+        <div class="card">
+            <h3>Stroke Recovery</h3>
+            <p>Post‑stroke rehabilitation focused on regaining movement and independence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pain Management</h3>
+            <p>Treatment for back, neck, knee and shoulder pain with evidence‑based methods.</p>
+        </div>
+
+        <div class="card">
+            <h3>Post‑Surgery Rehab</h3>
+            <p>Recovery programs after knee, spine and fracture surgeries.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="appointment">
+    <h2>Book Appointment</h2>
+
+    <form action="appointment.php" method="POST">
+        <label>Full Name</label>
+        <input type="text" name="name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone" required>
+
+        <label>Problem Area</label>
+        <select name="problem">
+            <option>Back Pain</option>
+            <option>Neck Pain</option>
+            <option>Shoulder Pain</option>
+            <option>Knee Pain</option>
+            <option>Sports Injury</option>
+            <option>Post-Surgery Rehab</option>
+        </select>
+
+        <label>Preferred Date</label>
+        <input type="date" name="date">
+
+        <label>Message</label>
+        <textarea name="message" rows="3"></textarea>
+
+        <button type="submit">Submit Appointment</button>
+    </form>
+</section>
+
+<section class="section" id="contact">
+    <div class="contact-box">
+        <h2>Call / WhatsApp</h2>
+        <a href="tel:9115092012">9115092012</a>
+        <p>Serving Lucknow • Rebuilding Movement, Restoring Life.</p>
+        <p style="margin-top:8px;font-size:13px;">Email: cortexushealth@gmail.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 CORTEXUS Physiotherapy • Lucknow
+</footer>
+
+</body>
+</html>
