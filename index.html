@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CORTEXUS Physiotherapy Clinic – Vikas Nagar, Lucknow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Basic SEO -->
+    <meta name="description" content="CORTEXUS Physiotherapy Clinic in Vikas Nagar, Lucknow – Back pain, neck pain, sports injury rehab, home exercise plans. Book your appointment now.">
+
+    <style>
+        :root {
+            --primary: #0a4b78;
+            --secondary: #0f6fa8;
+            --accent: #19b36b;
+            --bg: #f5f5f5;
+            --text: #222;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        header h1 { font-size: 20px; }
+        header .phone {
+            font-size: 14px;
+        }
+        header .phone a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav {
+            background: #083b5f;
+            padding: 8px 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .hero {
+            background: linear-gradient(to right, rgba(10,75,120,0.9), rgba(15,111,168,0.9)), url('https://picsum.photos/1200/500?blur=2') center/cover;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+        .hero .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 18px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: white;
+            font-weight: bold;
+        }
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+        .section {
+            padding: 30px 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .section h3 {
+            font-size: 22px;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        .section p {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+            font-size: 14px;
+        }
+        .card h4 {
+            margin-bottom: 8px;
+            color: var(--secondary);
+            font-size: 16px;
+        }
+        .badge {
+            display: inline-block;
+            background: #e8f5ff;
+            color: var(--secondary);
+            padding: 3px 8px;
+            border-radius: 20px;
+            font-size: 11px;
+            margin-bottom: 5px;
+        }
+        .two-column {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 20px;
+            align-items: flex-start;
+        }
+        @media (max-width: 900px) {
+            .two-column {
+                grid-template-columns: 1fr;
+            }
+        }
+        form {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+        }
+        label {
+            display: block;
+            margin-bottom: 4px;
+            font-size: 13px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            font-size: 13px;
+        }
+        textarea { resize: vertical; }
+        .small-text {
+            font-size: 12px;
+            color: #666;
+        }
+        footer {
+            background: #083b5f;
+            color: white;
+            text-align: center;
+            padding: 15px 10px;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+        .highlight {
+            color: var(--accent);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>CORTEXUS Physiotherapy Clinic</h1>
+    <div class="phone">
+        📞 <a href="tel:9876543210">Call: 98765 43210</a><br>
+        Vikas Nagar, Lucknow
+    </div>
+</header>
+
+<nav>
+    <a href="#services">Services</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#testimonials">Results</a>
+    <a href="#appointment">Book Appointment</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Back & Neck Pain Relief in Vikas Nagar, Lucknow</h2>
+    <p>Professional physiotherapy for back pain, neck pain, sports injuries and post-surgery rehab.  
+       Same-day appointments available.</p>
+    <div class="cta-buttons">
+        <a href="#appointment" class="btn btn-primary">Book Appointment Online</a>
+        <a href="tel:9876543210" class="btn btn-outline">Call Now</a>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <h3>Our Physiotherapy Services</h3>
+    <p>We provide evidence-based treatments with personalized exercise plans.</p>
+    <div class="cards">
+        <div class="card">
+            <span class="badge">Back Pain</span>
+            <h4>Lower Back Pain Therapy</h4>
+            <p>Manual therapy, mobilization and strengthening exercises to relieve chronic and acute back pain.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Neck & Shoulder</span>
+            <h4>Neck Pain & Cervical Issues</h4>
+            <p>Posture correction, ergonomic advice and targeted physiotherapy for neck stiffness and cervical spondylosis.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Sports</span>
+            <h4>Sports Injury Rehab</h4>
+            <p>Rehabilitation for ligament sprain, muscle strain and return-to-sport programs.</p>
+        </div>
+        <div class="card">
+            <span class="badge">Post-Surgery</span>
+            <h4>Post-Operative Physiotherapy</h4>
+            <p>Recovery plans after knee replacement, spine surgery and fracture fixation.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="why">
+    <h3>Why Choose CORTEXUS?</h3>
+    <div class="cards">
+        <div class="card">
+            <h4>Experienced Physiotherapist</h4>
+            <p>Qualified physiotherapist with experience in musculoskeletal and sports rehab.</p>
+        </div>
+        <div class="card">
+            <h4>Personalized Treatment</h4>
+            <p>Each patient gets a customized plan based on pain level, lifestyle and goals.</p>
+        </div>
+        <div class="card">
+            <h4>Exercise-Based Approach</h4>
+            <p>Focus on long-term relief through strengthening and mobility exercises.</p>
+        </div>
+        <div class="card">
+            <h4>Convenient Location</h4>
+            <p>Clinic located in Vikas Nagar, easily accessible from nearby areas.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="testimonials">
+    <h3>Patient Results</h3>
+    <div class="cards">
+        <div class="card">
+            <h4>“Back pain almost gone in 3 weeks”</h4>
+            <p class="small-text">Rahul, 32 – Office worker</p>
+            <p>“I had severe lower back pain. After regular sessions and home exercises, my pain reduced significantly.”</p>
+        </div>
+        <div class="card">
+            <h4>“Neck stiffness improved”</h4>
+            <p class="small-text">Neha, 27 – IT professional</p>
+            <p>“Got a proper posture plan and neck exercises. Now I can work longer without pain.”</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="appointment">
+    <h3>Book Your Appointment</h3>
+    <div class="two-column">
+        <div>
+            <p>Fill this form and we will call you to confirm your appointment.</p>
+            <form id="appointmentForm">
+                <label>Full Name</label>
+                <input type="text" id="name" required>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone" required>
+
+                <label>Select Problem Area</label>
+                <select id="problem">
+                    <option value="Back pain">Back pain</option>
+                    <option value="Neck pain">Neck pain</option>
+                    <option value="Shoulder pain">Shoulder pain</option>
+                    <option value="Knee pain">Knee pain</option>
+                    <option value="Sports injury">Sports injury</option>
+                    <option value="Post-surgery rehab">Post-surgery rehab</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label>Preferred Date</label>
+                <input type="date" id="date">
+
+                <label>Message (optional)</label>
+                <textarea id="message" rows="3" placeholder="Briefly describe your pain or issue"></textarea>
+
+                <button type="submit" class="btn btn-primary" style="margin-top:5px;">Submit Request</button>
+                <p class="small-text">We usually respond within a few hours during clinic timings.</p>
+            </form>
+        </div>
+        <div id="contact">
+            <div class="card">
+                <h4>Clinic Address</h4>
+                <p><span class="highlight">CORTEXUS Physiotherapy Clinic</span><br>
+                   Vikas Nagar, Lucknow<br>
+                   Uttar Pradesh</p>
+                <p><strong>Phone:</strong> <a href="tel:9876543210">98765 43210</a></p>
+                <p><strong>Timings:</strong><br>
+                   Mon–Sat: 10:00 AM – 1:00 PM, 5:00 PM – 8:00 PM</p>
+                <p class="small-text">Home exercise plans and follow-up guidance available.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 CORTEXUS Physiotherapy Clinic – Vikas Nagar, Lucknow  
+    | Back pain • Neck pain • Sports injury rehab
+</footer>
+
+<script>
+    // Simple front-end handler – backend later add kar sakte ho
+    document.getElementById('appointmentForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const data = {
+            name: document.getElementById('name').value,
+            phone: document.getElementById('phone').value,
+            problem: document.getElementById('problem').value,
+            date: document.getElementById('date').value,
+            message: document.getElementById('message').value
+        };
+
+        console.log('New appointment request:', data);
+        alert('Thank you! Your appointment request has been received. We will call you to confirm.');
+
+        this.reset();
+    });
+</script>
+
+</body>
+</html>
